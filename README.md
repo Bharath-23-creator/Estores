@@ -1,29 +1,30 @@
-# eStores – E-commerce Frontend Application
+# eStores – E-commerce Frontend
 
-eStores is a responsive e-commerce frontend application built using **React**, **Vite**, and **Bootstrap**.  
-The project demonstrates a complete shopping flow with modern UI and state management using React Context.
+## Overview
+A responsive e-commerce frontend application
+built using React.js and Bootstrap.
 
-##  Features
-- Product listing & category pages
-- Product details page
-- Cart & wishlist functionality
-- Search filtering
-- Checkout flow with order summary
-- Persistent cart & wishlist (localStorage)
-- Toast notifications
-- Responsive design
-
-##  Tech Stack
-- React (Vite)
-- React Router
-- Context API
+## Technologies
+- React.js
+- JavaScript
 - Bootstrap
-- React Icons
-- React Toastify
+- HTML
+- CSS
 
-##  Note
-This project uses **static product data** and focuses on frontend functionality and UI flow.  
-API integration can be added in future enhancements.
+## Features
+- Product listings
+- Product search
+- Shopping cart
+- Wishlist
+- Responsive user interface
 
-##  Author
-**Gajjela Bharath Chandra**
+## Screenshots
+<img width="1366" height="630" alt="Cart" src="https://github.com/user-attachments/assets/708b914e-488b-4013-92d3-b8251cf8c6bc" />
+
+
+## Live Demo
+https://estores-cyan.vercel.app
+
+## Run Locally
+npm install
+npm run dev
